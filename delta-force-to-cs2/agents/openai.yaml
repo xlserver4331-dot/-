@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习性三角洲转模CS2"
+  short_description: "从授权素材制作与核验 CS2 武器模组，覆盖装配、动画、材质、特效和交付"
+  default_prompt: "用 $delta-force-to-cs2 检查我的授权导出工程，按目标武器槽位完成装配、动作重定向、材质特效和离线交付验证。"
