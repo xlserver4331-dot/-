@@ -1,0 +1,4 @@
+interface:
+  display_name: "CS2 人物转模与动态验收"
+  short_description: "等比转模，修正跑跳时枪手不同步，复核头发、服装、配饰和换装效果"
+  default_prompt: "请使用 $cs2-avatar-dynamics 核对角色源文件和本机 CS2 骨架，保持原比例，修复持枪跟随与头发布料物理，分开记录离线检查和本地实机验收结果。"
